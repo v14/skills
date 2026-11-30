@@ -1,14 +1,13 @@
 # skills
 
-Agent skills. Each skill is a folder under `skills/` with a `SKILL.md`.
+A collection of custom agent skills I use for my own projects.
 
-| Skill | What it does |
-| --- | --- |
-| [design-engine](skills/design-engine/SKILL.md) | Runs a UI design or redesign in stages, stopping after each: interview, research, clickable example, then a proof-of-concept export or a production-ready build. Includes the standing UI build guidelines. |
+## Installation
 
-## Using a skill
+```bash
+npx skills add v14/skills
+```
 
-- **Devin:** install this repository as a plugin, or copy the skill folder into
-  a repository's `.agents/skills/`.
-- **Other agents or chats:** paste the contents of the skill's `SKILL.md` at
-  the start of the conversation.
+## Skills
+
+- [**design-engine**](./skills/design-engine/SKILL.md): A full UI design and development workflow that covers research, design direction, interactive prototypes, and production-ready implementation without the usual AI slop.
